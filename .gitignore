@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+web/dist/
+worker/dist/
+shared/dist/
+*.tsbuildinfo
+
+# Cloudflare Wrangler & local secrets
+.wrangler/
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+wrangler.local.jsonc
+wrangler.toml
+
+# Test artifacts, coverage, traces (may contain credentials or synthetic data)
+coverage/
+playwright-report/
+test-results/
+.stryker-tmp/
+reports/
+*.trace.zip
+
+# OS & editor
+.DS_Store
+Thumbs.db
+*.log

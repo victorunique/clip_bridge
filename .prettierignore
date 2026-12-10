@@ -1,0 +1,9 @@
+docs/PRD.md
+docs/TDD.md
+docs/UI-UX.md
+AGENTS.md
+package-lock.json
+coverage/
+playwright-report/
+test-results/
+.wrangler/

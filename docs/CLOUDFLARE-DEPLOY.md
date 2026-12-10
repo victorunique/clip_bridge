@@ -55,9 +55,9 @@ node scripts/init-secret.mjs
 
    - **Project name**：`clipbridge`
    - **Production branch**：`main`
-   - **Build command**（构建命令）：
+   - **Build command**（构建命令，Cloudflare 会先自动执行 `npm clean-install`，无需重复 `npm ci`）：
      ```bash
-     npm ci && node scripts/prepare-cf-config.mjs && npm run build
+     node scripts/prepare-cf-config.mjs && npm run build
      ```
    - **Deploy command**（部署命令）：
      ```bash

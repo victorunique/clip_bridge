@@ -46,11 +46,27 @@
     "textEmptyError": "Enter some text before sending.",
     "textTooLargeError": "Text must be 256 KiB (UTF-8) or smaller.",
     "chooseFiles": "Choose files",
+    "choosePhotos": "Choose photos",
+    "takePhoto": "Take photo",
     "dropOrPaste": "Drop files or paste an image",
     "stagedFiles": "{{count}} file(s) ready to send",
     "clearStaged": "Clear",
     "keepPageOpen": "Keep this page open until all uploads finish.",
     "batchLimitExceeded": "You can add up to 20 files per batch."
+  },
+  "camera": {
+    "title": "Take a photo",
+    "starting": "Starting camera…",
+    "capture": "Capture",
+    "retake": "Retake",
+    "usePhoto": "Use photo",
+    "switchCamera": "Switch camera",
+    "fallbackUpload": "Choose from photos instead",
+    "permissionDenied": "Camera permission was denied. Allow camera access in your browser settings or choose a photo instead.",
+    "notFound": "No camera was found on this device. Choose a photo from your library or files instead.",
+    "inUse": "The camera is in use by another application. Close it and try again.",
+    "unavailable": "Direct camera capture is unavailable in this browser. Choose a photo instead.",
+    "captureFailed": "Could not capture the photo. Please try again."
   },
   "uploads": {
     "heading": "Upload queue",

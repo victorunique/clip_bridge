@@ -46,11 +46,27 @@
     "textEmptyError": "请输入要发送的内容。",
     "textTooLargeError": "单条文本不得超过 256 KiB（UTF-8）。",
     "chooseFiles": "选择文件",
+    "choosePhotos": "选择照片",
+    "takePhoto": "拍照",
     "dropOrPaste": "拖放文件或粘贴图片",
     "stagedFiles": "已选择 {{count}} 个文件待发送",
     "clearStaged": "清空",
     "keepPageOpen": "请保持此页面打开，直到全部上传完成。",
     "batchLimitExceeded": "单批最多添加 20 个文件。"
+  },
+  "camera": {
+    "title": "拍摄照片",
+    "starting": "正在启动摄像头…",
+    "capture": "拍照",
+    "retake": "重拍",
+    "usePhoto": "使用照片",
+    "switchCamera": "切换镜头",
+    "fallbackUpload": "从相册或文件选择",
+    "permissionDenied": "摄像头权限被拒绝。请在浏览器设置中允许访问摄像头，或改为从相册选择。",
+    "notFound": "未检测到可用摄像头，请改为从相册或文件选择。",
+    "inUse": "摄像头正被其他应用占用，请关闭后重试。",
+    "unavailable": "当前浏览器不支持直接拍照，请改为从相册或文件选择。",
+    "captureFailed": "拍照失败，请重试。"
   },
   "uploads": {
     "heading": "上传队列",
